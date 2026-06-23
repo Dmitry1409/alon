@@ -1,0 +1,217 @@
+.call_me_wrapp{
+	position: fixed;
+	width: 100%;
+	height: 100%;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	z-index: 90;
+	opacity: 1;
+	transition: opacity 0.6s;
+}
+.call_me_wrapp > div{
+	padding: 30px;
+	position: relative;
+	background-color: white;
+}
+.call_me_wrapp input{
+	width: 100%;
+	height: 50px;
+	border-radius: 50px;
+	padding: 10px 20px;
+	border: 1px solid rgba(0,0,0,0.3);
+	margin-bottom: 10px;
+}
+.call_me_wrapp input:focus{
+	outline: none;
+}
+.input_label_call_me{
+	font-size: 12px;
+}
+.ch_box_block_call_me{
+	display: flex;
+	font-size: 12px;
+}
+.ch_box_block_call_me input{
+	width: unset;
+	height: unset;
+	margin-right: 10px;
+}
+.ch_box_block_call_me a{
+	color: black;
+}
+.call_me_none{
+	display: none;
+}
+.call_me_opacity{
+	opacity: 0;
+} 
+.succes_msg_modal{
+	display: none;
+	position: fixed;
+	left: 0;
+	top: 0;
+	width: 100%;
+	height: 100%;
+	background-color: rgba(0,0,0,0.6);	
+	z-index: 70;
+	justify-content: center;
+	align-items: center;
+	padding: 0 20px;
+	opacity: 0;
+	transition: opacity 0.5s;
+}
+.succes_msg_modal > div{
+	display: flex;
+	position: relative;
+	padding: 30px;
+	border-top-left-radius: 30px;
+	border-bottom-right-radius: 30px;
+	justify-content: center;
+	align-items: center;
+	text-align: center;
+	background-color: white;
+}
+.close_succes_block{
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 25px;
+    height: 25px;
+    transform: rotateX(0deg) rotateY(0deg) rotateZ(43deg);
+    z-index: 75;
+}
+.clos_succ_wrap{
+	position: absolute;
+    width: 35px;
+    height: 35px;
+    right: -20px;
+    top: -20px;
+    background-color: rgba(22, 50, 61, 1);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    border-radius: 35px;
+}
+.visible_opacity{
+	opacity: 1;
+}
+.visible_flex{
+	display: flex;
+}
+.edit_dialog_cont{
+	display: none;
+	position: fixed;
+	top: 0;
+	right: 0;
+	left: 0;
+	bottom: 0;
+	background-color: rgba(0,0,0,0.5);
+	z-index: 50;
+	justify-content: center;
+	align-items: center;
+	opacity: 0;
+	transition: 0.5s;
+}
+.edit_diolog_item{
+	width: 300px;
+	height: 300px;
+	padding: 20px;
+	position: relative;
+	background-color: white;
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+}
+.edit_diolog_item button{
+	display: flex;
+    cursor: pointer;
+    vertical-align: top;
+    padding-top: 16px;
+    padding-right: 30px;
+    padding-bottom: 16px;
+    padding-left: 30px;
+    background-color: rgba(0,195,17, 1);
+    color: white;
+    position: relative;
+    text-decoration-line: none;
+    border-top-width: 10px;
+    border-right-width: 10px;
+    border-bottom-width: 10px;
+    border-left-width: 10px;
+    border-top-style: none;
+    border-right-style: none;
+    border-bottom-style: none;
+    border-left-style: none;
+    margin-top: 30px;
+    border-radius: 250px;
+    transition-property: all;
+    transition-duration: 300ms;
+    transition-delay: 0ms;
+    transition-timing-function: ease;
+    box-shadow: 0px 0px 0px 10px rgba(0,195,17, 0.15);
+    border-color: rgba(255,255,255, 0.68);
+    text-align: center;
+    justify-content: center;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    background-image: linear-gradient(to right, rgba(0,195,17, 1) 0%, rgba(186,241,20, 1) 100%);
+    background-repeat: no-repeat;
+    background-position: left 0px top 0px;
+    background-size: auto;
+    background-attachment: scroll;
+    min-height: auto;
+}
+.edit_diolog_item textarea{
+	margin-top: 20px;
+	width: 100%;
+	height: 400px;
+	font-size: 18px;
+	border: 1px solid grey;
+	border-radius: 25px;
+	padding: 15px;
+}
+.edit_diolog_item textarea:focus{
+	outline: none;
+}
+.close_btn_mod_dial{
+	position: absolute;
+	width: 35px;
+	height: 35px;
+	right: -20px;
+	top: -20px;
+	background-color: rgba(22,50,61,1);
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	cursor: pointer;
+	border-radius: 35px;
+}
+.insert_foto_modal_id div.edit_diolog_item{
+	height: unset;
+	max-height: 80vh;
+}
+.insert_foto_modal_id li{
+	display: flex;
+	align-items: center;
+	justify-content: left;
+	border : 1px solid grey;
+	padding: 5px;
+	margin-bottom: 5px;
+}
+.insert_foto_modal_id img{
+	width: 30px;
+	height: 30px;
+	margin-right: 5px;
+}
+.insert_foto_modal_id ul{
+	padding-left: unset;
+}
+.insert_foto_modal_id input {
+	margin: unset;
+	width: unset;
+	height: unset;
+	margin-right: 5px;
+}

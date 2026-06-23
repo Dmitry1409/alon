@@ -1,0 +1,135 @@
+.our_works_cont{
+	padding: 20px 20px;
+}
+.our_works_karus_cont{
+	position: relative;
+	width: 100%;
+	height: 320px;
+}
+.kar_padd_wrapp{
+	padding: 20px;
+}
+.our_works_karus_cont > div{
+	padding: inherit;
+}
+.our_works_cont h1{
+	text-align: center;
+	margin-top: 80px;
+}
+.our_work_kar_item{
+	position: absolute;
+	padding: inherit;
+	width: 100%;
+	height: 320px;
+	top: 0;
+	left: 0;
+	transition: 2s;
+}
+.our_img_blur{
+	position: absolute;
+	width: 100%;
+	height: 100%;
+	background-color: rgba(0,0,0,0.3);
+	z-index: 10;
+}
+.our_img_blur:hover{
+	background-color: transparent;
+}
+.span_svg_our_img{
+	position: absolute;
+	width: 40px;
+	height: 40px;
+	right: 10px;
+	bottom: 10px;
+	z-index: 20;
+}
+.kar_hidden{
+	opacity: 0;
+}
+.kar_active{
+	opacity: 1;
+}
+.our_work_kar_item img{
+	object-fit: cover;
+	width: 100%;
+	height: 100%;
+}
+.upload_img{
+	display: flex;
+	margin-top: 30px;
+	justify-content: center;
+	align-items: center;
+	flex-direction: column;
+}
+.upload_img div{
+	display: flex;
+	justify-content: center;
+	padding: 20px;
+	width: 150px;
+	color: white;
+	text-transform: uppercase;
+	border-radius: 40px;
+	background-image: linear-gradient(to right, rgba(0, 195, 17, 1) 0%, rgba(186, 241, 20, 1) 100%);
+	margin-top: 20px;
+	cursor: pointer;
+	font-size: 13px;
+}
+@media(min-width: 500px){
+	.our_work_kar_item{
+		height: 400px;
+	}
+	.our_works_karus_cont{
+		display: flex;
+	}
+	.kar_cont_500{
+		width: 50%;
+		position: relative;
+		margin-right: 3px;
+	}
+	.kar_500_act{
+		opacity: 1;
+	}
+	.our_works_karus_cont{
+		height: 400px;
+	}
+	.our_works_karus_cont > div{
+		padding: unset;
+	}
+}
+@media(min-width: 990px){
+	.our_work_kar_item{
+		position: relative;
+		margin-right: 3px;
+		flex-shrink: 0;
+		width: calc((100vw - 128px) / 4);
+	}
+	.our_img_blur{
+		width: calc((100vw - 128px) / 4);
+	}
+	.kar_hidden{
+		opacity: 1;
+	}
+	.our_works_karus_cont > div{
+		display: flex;
+		width: unset;
+		flex-shrink: 0;
+		margin-right: unset;
+	}
+	.our_works_karus_cont{
+		will-change: transform;
+		padding: unset;
+	}
+	.kar_wrap{
+		width: 100%;
+		overflow: hidden;
+	}
+	.our_works_cont{
+		padding: 20px 50px;
+	}
+	.our_works_cont h1{
+		text-align: unset;
+		font-size: 40px;
+		margin-bottom: 50px;
+		font-weight: 700;
+	}
+}
