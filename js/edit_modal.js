@@ -37,7 +37,7 @@ window.addEventListener("DOMContentLoaded",()=>{
 	async function send_zakaz_call_me(){
 		let name = document.querySelector('.call_me_wrapp input[name=name]').value
 		let phone = document.querySelector('.call_me_wrapp input[name=phone]').value
-		let res = await fetch(`send_zakaz_call.php?name=${name}&phone=${phone}`)
+		let res = await fetch(`mailer/send.php?name=${name}&phone=${phone}`)
 		close_call_me_modal()
 		let ot = await res.text()
 		if(ot == "succes"){
