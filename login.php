@@ -1,6 +1,7 @@
 <?php
 	session_start();
-
+	include "conf_alon.php";
+	
 	$db = new SQLite3('al_db.db');
 	
 	if($_SERVER['REQUEST_METHOD']=="POST"){

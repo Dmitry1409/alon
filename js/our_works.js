@@ -7,6 +7,13 @@ window.addEventListener("DOMContentLoaded", ()=>{
 	let kar_990_flag
 	let karus_action_flag
 	let karus_interval
+	let del_cl_img = document.querySelectorAll('.delet_img')
+	document.querySelector('.del_img_btn_id').addEventListener('click', fetch_delete_img)
+
+
+	for(let i=0; i<del_cl_img.length; i++){
+		del_cl_img[i].addEventListener('click', del_img_act)
+	}
 
 	let foto = {
 		length: 0,
@@ -22,6 +29,36 @@ window.addEventListener("DOMContentLoaded", ()=>{
 		document.addEventListener('scroll', scrollAction970)
 	}else{
 		document.addEventListener('scroll', scrollAct_500)
+	}
+
+	function del_img_act(e){
+		e.preventDefault()
+		let img = this.parentNode.querySelector('img')
+		let modal = document.querySelector('.del_img_id')
+		modal.classList.add('del_modal_visbl')
+		img_view = modal.querySelector('img')
+		img_view.setAttribute("src", img.getAttribute('src'))
+		img_view.setAttribute('img_id', img.getAttribute('img_id'))
+		return
+		if(confirm(`Удалить изображение ${img.getAttribute('src')}`)){
+			fetch_delete_img(img.getAttribute('img_id'), img.getAttribute('src'))
+		}
+	}
+
+	async function fetch_delete_img(){
+		let img = this.parentNode.parentNode.querySelector('img')
+		let res = await fetch(`delete_img_our_works.php?id_img=${img.getAttribute('img_id')}&src=${img.getAttribute('src')}`)
+		let ot = await res.text()
+		if(ot=="succes"){
+			view_succ_msg("Успешно")
+		}else{
+			view_succ_msg(ot)
+		}
+		setTimeout(()=>{
+			close_succes_block()
+			close_modal_del_img()
+			location.reload()
+		},1500)
 	}
 
 	function scrollAct_500(){
@@ -212,7 +249,7 @@ window.addEventListener("DOMContentLoaded", ()=>{
 		if(!karus_action_flag){
 			karus_action_flag = true
 			if(!karus_interval){
-				karus_interval=setInterval(karus_go_interval, 3000)
+				karus_interval=setInterval(karus_go_interval, 3500)
 			}
 			
 		}

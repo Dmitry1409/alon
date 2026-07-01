@@ -23,7 +23,7 @@
 	height: 320px;
 	top: 0;
 	left: 0;
-	transition: 2s;
+	transition: 0.7s;
 }
 .our_img_blur{
 	position: absolute;
@@ -49,10 +49,24 @@
 .kar_active{
 	opacity: 1;
 }
-.our_work_kar_item img{
+.our_works_img{
 	object-fit: cover;
 	width: 100%;
 	height: 100%;
+}
+.delet_img{
+	display: none;
+	position: absolute;
+	background-image: url("../img/close.png");
+	background-size: cover;
+	top: 0;
+	right: 0;
+	width: 30px;
+	height: 30px;
+	z-index: 40;
+}
+.del_img_visible{
+	display: unset;
 }
 .upload_img{
 	display: flex;

@@ -12,10 +12,15 @@ function close_call_me_modal(){
 		con.classList.add('call_me_none')
 	}, 600)
 }
+function close_modal_del_img(){
+	let cont = document.querySelector('.del_img_id')
+	cont.classList.remove('del_modal_visbl')
+}
 window.addEventListener("DOMContentLoaded",()=>{
 	let all_admin_elem = document.querySelectorAll(".admin_elem");
 	let row_id = null
 	let category = ''
+	document.querySelector('.close_del_img_modal_id').addEventListener('click', close_modal_del_img)
 	document.querySelector('.cl_btn_dial_id').addEventListener('click', close_modal_edit)
 	for(let i=0; i<all_admin_elem.length; i++){
 		all_admin_elem[i].addEventListener('click', click_admin_element)
@@ -33,6 +38,8 @@ window.addEventListener("DOMContentLoaded",()=>{
 	document.querySelector('.succes_msg_modal').addEventListener('click', close_succes_block)
 	document.querySelector('.cl_call_me_id').addEventListener('click', close_call_me_modal)
 	document.querySelector('.send_zakaz_call_id').addEventListener('click', send_zakaz_call_me)
+
+
 
 	async function send_zakaz_call_me(){
 		let name = document.querySelector('.call_me_wrapp input[name=name]').value

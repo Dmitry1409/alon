@@ -215,3 +215,16 @@
 	height: unset;
 	margin-right: 5px;
 }
+.del_modal_visbl{
+	display: flex;
+	opacity: 1;
+}
+.del_img_mod_cont_img{
+	width: 100px;
+	height: 100px;
+}
+.del_img_mod_cont_img img{
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}

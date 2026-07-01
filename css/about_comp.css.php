@@ -140,7 +140,11 @@
 @media(min-width: 500px){
 	.about_img_fon{
 		width: 30%;
-		background-image: url("../img/sfef32g2g2g.webp");
+		position: relative;
+		<?php
+			$fon = $db->querySingle("SELECT src FROM change_img WHERE category = 'about_comp1' AND active = 'да'");
+		?>
+		background-image: url("../img/<?php echo $fon ?>");
 		background-position: center center;
 		background-size: cover;
 	}
@@ -199,7 +203,11 @@
 	}
 	.nemn_img_cont{
 		width: 40%;
-		background-image: url("../img/f04f2ggsgsb.webp");
+		position: relative;
+		<?php
+			$fon = $db->querySingle("SELECT src FROM change_img WHERE category = 'about_comp2' AND active = 'да'");
+		?>
+		background-image: url("../img/<?php echo $fon ?>");
 		background-position: center center;
 		background-size: cover;
 	}

@@ -31,6 +31,12 @@ body{
 }
 .header_logo_cont a{
 	position: relative;
+	width: 70px;
+	height: 70px;
+}
+.header_logo_cont img{
+	width: 100%;
+	height: 100%;
 }
 .fon_fead_dop{
 	padding: 30px;

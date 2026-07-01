@@ -9,7 +9,7 @@
 	}
 </style>
 <?php
-	// include "../conf_alon.php";
+
 	session_start();
 	$auto = null;
 	$readonly = null;

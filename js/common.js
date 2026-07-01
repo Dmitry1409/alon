@@ -20,7 +20,6 @@ function view_succ_msg(text){
 	let con = document.querySelector(".succes_msg_modal")
 	con.classList.add('visible_flex')
 	if(text){
-		console.log('text')
 		con.querySelector('h2').innerText = text
 	}
 	setTimeout(()=>{

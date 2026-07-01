@@ -77,3 +77,21 @@
 		</div>
 	</div>	
 </div>
+<div class="edit_dialog_cont del_img_id">
+	<div class="edit_diolog_item">
+		<div class="close_btn_mod_dial close_del_img_modal_id">
+			<span class="cl_btn_span">
+				<svg xmlns="http://www.w3.org/2000/svg" width="40" fill="white" height="41" viewBox="0 0 40 41" data-prefix="iok8nsg3i">
+					<path d="M40.015 21.018l-13.16-.009V20l13.16.008v1.011zM19.487 41.006l.026-41.012h1l-.026 41.012h-1zm-19.5-20.013v-1.011l14.574.009V21z" fill-rule="evenodd" class="path-iuqa4vofd"></path>
+				</svg>
+			</span>
+		</div>
+		<h3>Удалить изображение: </h3>
+		<div class="del_img_mod_cont_img">
+			<img src="">
+		</div>
+		<div>
+			<button class="del_img_btn_id">удалить</button>
+		</div>
+	</div>
+</div>
